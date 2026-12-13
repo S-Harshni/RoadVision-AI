@@ -261,9 +261,11 @@ code { font-family: var(--font-mono); font-size: 0.875em; background: var(--surf
 
 /* ---------- charts ---------- */
 .chart { margin: 0; }
-.chart-legend { font-size: 0.8125rem; }
+.chart-legend { display: flex; gap: 16px; justify-content: center; list-style: none; margin: 4px 0 0; padding: 0; font-size: 0.8125rem; color: var(--text-muted); }
+.chart-legend li::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; background: var(--lc); }
+.lg-1 { --lc: var(--chart-1); }
+.lg-2 { --lc: var(--chart-2); }
 .recharts-default-tooltip { background: var(--surface) !important; border: 1px solid var(--border-strong) !important; border-radius: var(--radius-sm); color: var(--text); }
-.recharts-legend-item-text { color: var(--text-muted) !important; }
 
 /* ---------- auth ---------- */
 .auth { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
@@ -314,3 +316,5 @@ code { font-family: var(--font-mono); font-size: 0.875em; background: var(--surf
   .hide-sm { display: none; }
   .show-sm { display: block !important; }
 }
+.details-grid, .report-grid { align-items: start; }
+.field label.sev-option { font-weight: 400; }

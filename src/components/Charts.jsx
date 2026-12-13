@@ -1,4 +1,4 @@
-import { Area, AreaChart, Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import { Area, AreaChart, Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import { monthLabel } from '../lib/format';
 import { DAMAGE_LABELS, SEVERITIES, SEVERITY_LABELS } from '../lib/workflow';
 
@@ -15,11 +15,14 @@ export function TimelineChart({ timeline }) {
           <XAxis dataKey="label" {...axis} />
           <YAxis allowDecimals={false} {...axis} />
           <Tooltip {...tip} />
-          <Legend wrapperClassName="chart-legend" />
           <Area type="monotone" dataKey="reported" name="Reported" stroke="var(--chart-1)" fill="var(--chart-1)" fillOpacity={0.15} strokeWidth={2} isAnimationActive={false} />
           <Area type="monotone" dataKey="resolved" name="Resolved" stroke="var(--chart-2)" fill="var(--chart-2)" fillOpacity={0.12} strokeWidth={2} isAnimationActive={false} />
         </AreaChart>
       </ResponsiveContainer>
+      <ul className="chart-legend" aria-hidden="true">
+        <li className="lg-1">Reported</li>
+        <li className="lg-2">Resolved</li>
+      </ul>
       <figcaption className="sr-only">
         {data.map((m) => `${m.label}: ${m.reported} reported, ${m.resolved} resolved`).join('; ')}
       </figcaption>
