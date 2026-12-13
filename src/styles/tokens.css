@@ -1,0 +1,76 @@
+/* RoadVision, S Harshni edition: "asphalt and lane marking" identity.
+   Every colour, radius, font and motion value the UI uses lives here. */
+:root {
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --nav-w: 248px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur: 180ms;
+
+  color-scheme: dark;
+  --bg: #0c0e11;
+  --surface: #161a20;
+  --surface-2: #1d222a;
+  --border: #2a3039;
+  --border-strong: #3a424d;
+  --text: #eceef1;
+  --text-muted: #a1aab5;
+  --accent: #f5a524;
+  --accent-hover: #ffb84a;
+  --on-accent: #1a1204;
+  --accent-text: #ffc061;
+  --accent-soft: rgba(245, 165, 36, 0.12);
+  --focus: #ffc061;
+  --danger: #ff7b7b;
+  --success: #4fbf8a;
+  --sev-minor: #4fbf8a;
+  --sev-moderate: #d6c24a;
+  --sev-severe: #f08a4b;
+  --sev-critical: #ef4e5a;
+  --st-reported: #8fa3bf;
+  --st-verified: #6cb6ff;
+  --st-in_progress: #f5a524;
+  --st-resolved: #4fbf8a;
+  --st-rejected: #8b95a1;
+  --chart-1: #f5a524;
+  --chart-2: #6cb6ff;
+  --chart-grid: #262c35;
+  --shadow: 0 12px 32px -16px rgba(0, 0, 0, 0.6);
+  --map-filter: invert(1) hue-rotate(180deg) brightness(0.85) saturate(0.4) contrast(0.95);
+  --brand-mark: var(--accent);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f3ef;
+  --surface: #ffffff;
+  --surface-2: #f0efea;
+  --border: #dedbd2;
+  --border-strong: #c7c3b8;
+  --text: #16181c;
+  --text-muted: #525a65;
+  --accent-hover: #e8961a;
+  --accent-text: #8a5300;
+  --accent-soft: rgba(245, 165, 36, 0.16);
+  --focus: #8a5300;
+  --danger: #c62f3b;
+  --success: #23794f;
+  --sev-minor: #23905e;
+  --sev-moderate: #8a7810;
+  --sev-severe: #c4561a;
+  --sev-critical: #cf2d3b;
+  --st-reported: #5a6b85;
+  --st-verified: #1f6fc4;
+  --st-in_progress: #a86400;
+  --st-resolved: #23794f;
+  --st-rejected: #6b7380;
+  --chart-1: #d98a0b;
+  --chart-2: #1f6fc4;
+  --chart-grid: #e6e3db;
+  --shadow: 0 12px 32px -20px rgba(20, 20, 20, 0.25);
+  --map-filter: saturate(0.7);
+}
