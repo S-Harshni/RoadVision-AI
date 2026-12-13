@@ -3,7 +3,7 @@ import { chromium } from '@playwright/test';
 
 const BASE = process.env.SHOT_URL || 'http://localhost:5108/RoadVision-AI/';
 const OUT = 'docs/screenshots';
-const sizes = { mobile: { width: 375, height: 812 }, tablet: { width: 768, height: 1024 }, desktop: { width: 1280, height: 800 } };
+const sizes = { mobile: { width: 375, height: 812 }, tablet: { width: 768, height: 1024 }, desktop: { width: 1280, height: 1100 } };
 const shots = [
   ['login', null, '#/login'],
   ['citizen-overview', 'Citizen', '#/'],
@@ -31,7 +31,7 @@ for (const [size, viewport] of Object.entries(sizes)) {
       await page.waitForTimeout(1200);
     }
     await page.waitForTimeout(800);
-    await page.screenshot({ path: `${OUT}/${name}-${size}.png`, fullPage: size === 'desktop' && name !== 'map' });
+    await page.screenshot({ path: `${OUT}/${name}-${size}.png`, fullPage: false });
     await page.close();
   }
 }
